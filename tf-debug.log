@@ -1,0 +1,72 @@
+2025-08-09T16:58:27.246Z [INFO]  Terraform version: 1.9.8
+2025-08-09T16:58:27.246Z [DEBUG] using github.com/hashicorp/go-tfe v1.58.0
+2025-08-09T16:58:27.246Z [DEBUG] using github.com/hashicorp/hcl/v2 v2.20.0
+2025-08-09T16:58:27.246Z [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2025-08-09T16:58:27.246Z [DEBUG] using github.com/zclconf/go-cty v1.14.4
+2025-08-09T16:58:27.246Z [INFO]  Go runtime version: go1.22.7
+2025-08-09T16:58:27.246Z [INFO]  CLI args: []string{"terraform", "apply", "-auto-approve"}
+2025-08-09T16:58:27.246Z [DEBUG] Attempting to open CLI config file: /home/ec2-user/.terraformrc
+2025-08-09T16:58:27.246Z [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2025-08-09T16:58:27.246Z [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2025-08-09T16:58:27.246Z [DEBUG] ignoring non-existing provider search directory /home/ec2-user/.terraform.d/plugins
+2025-08-09T16:58:27.246Z [DEBUG] ignoring non-existing provider search directory /home/ec2-user/.local/share/terraform/plugins
+2025-08-09T16:58:27.246Z [DEBUG] ignoring non-existing provider search directory /usr/local/share/terraform/plugins
+2025-08-09T16:58:27.246Z [DEBUG] ignoring non-existing provider search directory /usr/share/terraform/plugins
+2025-08-09T16:58:27.246Z [INFO]  CLI command args: []string{"apply", "-auto-approve"}
+2025-08-09T16:58:27.488Z [DEBUG] checking for provisioner in "."
+2025-08-09T16:58:27.488Z [DEBUG] checking for provisioner in "/usr/local/bin"
+2025-08-09T16:58:27.488Z [INFO]  backend/local: starting Apply operation
+2025-08-09T16:58:27.489Z [DEBUG] created provider logger: level=debug
+2025-08-09T16:58:27.489Z [INFO]  provider: configuring client automatic mTLS
+2025-08-09T16:58:27.507Z [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 args=[".terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2"]
+2025-08-09T16:58:27.507Z [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 pid=28101
+2025-08-09T16:58:27.507Z [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2
+2025-08-09T16:58:27.524Z [INFO]  provider.terraform-provider-docker_v3.6.2: configuring server automatic mTLS: timestamp=2025-08-09T16:58:27.524Z
+2025-08-09T16:58:27.539Z [DEBUG] provider.terraform-provider-docker_v3.6.2: plugin address: address=/tmp/plugin1798326682 network=unix timestamp=2025-08-09T16:58:27.539Z
+2025-08-09T16:58:27.539Z [DEBUG] provider: using plugin: version=5
+2025-08-09T16:58:27.561Z [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2025-08-09T16:58:27.562Z [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 id=28101
+2025-08-09T16:58:27.562Z [DEBUG] provider: plugin exited
+2025-08-09T16:58:27.563Z [DEBUG] Building and walking validate graph
+2025-08-09T16:58:27.563Z [DEBUG] ProviderTransformer: "docker_image.nginx" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/kreuzwerker/docker"]
+2025-08-09T16:58:27.563Z [DEBUG] ProviderTransformer: "docker_container.nginx" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/kreuzwerker/docker"]
+2025-08-09T16:58:27.563Z [DEBUG] ReferenceTransformer: "docker_image.nginx" references: []
+2025-08-09T16:58:27.563Z [DEBUG] ReferenceTransformer: "docker_container.nginx" references: [docker_image.nginx]
+2025-08-09T16:58:27.563Z [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/kreuzwerker/docker\"]" references: []
+2025-08-09T16:58:27.564Z [DEBUG] Starting graph walk: walkValidate
+2025-08-09T16:58:27.564Z [DEBUG] created provider logger: level=debug
+2025-08-09T16:58:27.564Z [INFO]  provider: configuring client automatic mTLS
+2025-08-09T16:58:27.570Z [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 args=[".terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2"]
+2025-08-09T16:58:27.570Z [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 pid=28106
+2025-08-09T16:58:27.570Z [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2
+2025-08-09T16:58:27.587Z [INFO]  provider.terraform-provider-docker_v3.6.2: configuring server automatic mTLS: timestamp=2025-08-09T16:58:27.587Z
+2025-08-09T16:58:27.601Z [DEBUG] provider.terraform-provider-docker_v3.6.2: plugin address: address=/tmp/plugin3929079677 network=unix timestamp=2025-08-09T16:58:27.601Z
+2025-08-09T16:58:27.601Z [DEBUG] provider: using plugin: version=5
+2025-08-09T16:58:27.620Z [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2025-08-09T16:58:27.621Z [ERROR] provider: error encountered while scanning stdout: error="read |0: file already closed"
+2025-08-09T16:58:27.621Z [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 id=28106
+2025-08-09T16:58:27.622Z [DEBUG] provider: plugin exited
+2025-08-09T16:58:27.622Z [INFO]  backend/local: apply calling Plan
+2025-08-09T16:58:27.622Z [DEBUG] Building and walking plan graph for NormalMode
+2025-08-09T16:58:27.622Z [DEBUG] ProviderTransformer: "docker_image.nginx (expand)" (*terraform.nodeExpandPlannableResource) needs provider["registry.terraform.io/kreuzwerker/docker"]
+2025-08-09T16:58:27.622Z [DEBUG] ProviderTransformer: "docker_container.nginx (expand)" (*terraform.nodeExpandPlannableResource) needs provider["registry.terraform.io/kreuzwerker/docker"]
+2025-08-09T16:58:27.622Z [DEBUG] ReferenceTransformer: "docker_image.nginx (expand)" references: []
+2025-08-09T16:58:27.622Z [DEBUG] ReferenceTransformer: "docker_container.nginx (expand)" references: [docker_image.nginx (expand)]
+2025-08-09T16:58:27.622Z [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/kreuzwerker/docker\"]" references: []
+2025-08-09T16:58:27.622Z [DEBUG] Starting graph walk: walkPlan
+2025-08-09T16:58:27.622Z [DEBUG] created provider logger: level=debug
+2025-08-09T16:58:27.622Z [INFO]  provider: configuring client automatic mTLS
+2025-08-09T16:58:27.628Z [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 args=[".terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2"]
+2025-08-09T16:58:27.628Z [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 pid=28112
+2025-08-09T16:58:27.628Z [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2
+2025-08-09T16:58:27.644Z [INFO]  provider.terraform-provider-docker_v3.6.2: configuring server automatic mTLS: timestamp=2025-08-09T16:58:27.644Z
+2025-08-09T16:58:27.660Z [DEBUG] provider.terraform-provider-docker_v3.6.2: plugin address: address=/tmp/plugin1049048283 network=unix timestamp=2025-08-09T16:58:27.660Z
+2025-08-09T16:58:27.660Z [DEBUG] provider: using plugin: version=5
+2025-08-09T16:58:27.673Z [WARN]  ValidateProviderConfig from "provider[\"registry.terraform.io/kreuzwerker/docker\"]" changed the config value, but that value is unused
+2025-08-09T16:58:27.675Z [ERROR] provider.terraform-provider-docker_v3.6.2: Response contains error diagnostic: diagnostic_detail="" tf_provider_addr=provider tf_req_id=7c5102f2-1929-2f48-2026-1e3c95f2feee tf_rpc=Configure @caller=github.com/hashicorp/terraform-plugin-go@v0.27.0/tfprotov5/internal/diag/diagnostics.go:58 @module=sdk.proto diagnostic_severity=ERROR diagnostic_summary="Error pinging Docker server, please make sure that unix:///var/run/docker.sock is reachable and has a  '_ping' endpoint. Error: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?" tf_proto_version=5.9 timestamp=2025-08-09T16:58:27.675Z
+2025-08-09T16:58:27.675Z [ERROR] vertex "provider[\"registry.terraform.io/kreuzwerker/docker\"]" error: Error pinging Docker server, please make sure that unix:///var/run/docker.sock is reachable and has a  '_ping' endpoint. Error: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+2025-08-09T16:58:27.675Z [WARN]  Planning encountered errors, so plan is not applyable
+2025-08-09T16:58:27.677Z [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2025-08-09T16:58:27.678Z [ERROR] provider: error encountered while scanning stdout: error="read |0: file already closed"
+2025-08-09T16:58:27.678Z [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/kreuzwerker/docker/3.6.2/linux_amd64/terraform-provider-docker_v3.6.2 id=28112
+2025-08-09T16:58:27.678Z [DEBUG] provider: plugin exited
